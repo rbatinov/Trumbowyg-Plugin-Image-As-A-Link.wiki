@@ -1,4 +1,4 @@
-Welcome to the Trumbowyg-Plugin-Image-As-A-Link wiki!
+# Welcome to the Trumbowyg-Plugin-Image-As-A-Link wiki!
 
 This is a simple plugin for the Trumbowyg editor. It can be used to insert an image which acts as a link and points to somewhere.  
 [Plugin DEMO](https://rbatinov.github.io/Trumbowyg-Plugin-Image-As-A-Link/)
